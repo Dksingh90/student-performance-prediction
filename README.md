@@ -1,2 +1,18 @@
-# student-performance-prediction
-Machine Learning project for predicting student performance using Python and Scikit-Learn
+# Student Performance Prediction
+
+Status: Ongoing
+
+## Tech Stack
+- Python
+- NumPy
+- Pandas
+- Scikit-Learn
+- Matplotlib
+
+## Objective
+Predict student academic performance using machine learning techniques.
+
+## Current Progress
+- Repository setup completed
+- Dataset selection in progress
+- Model development in progress
